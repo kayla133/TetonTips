@@ -1,0 +1,30 @@
+body {
+    text-align: center;
+}
+
+img {
+    height: 200px;
+}
+
+section {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; 
+    justify-items: center; 
+    align-items: center;   
+}
+
+.left-images {
+    grid-column: 1/2;
+}
+
+.map {
+    grid-column: 2/3;
+}
+
+.right-images {
+    grid-column: 3/4;
+}
+
+.map img {
+    height: 1000px;
+}
