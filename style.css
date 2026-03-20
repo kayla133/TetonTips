@@ -1,47 +1,39 @@
-body {
-    text-align: center;
+body, html {
     margin: 0;
     padding: 0;
-    font-family: sans-serif;
+    height: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+#wrapper {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    padding: 10px 20px;
+    box-sizing: border-box;
 }
 
 header {
-    padding: 20px;
-    background-color: #f4f4f4;
+    text-align: center;
+    padding: 10px 0;
 }
 
-section {
-    display: grid;
-    /* Map column is wider (2fr) than the side columns (1fr) */
-    grid-template-columns: 1fr 2fr 1fr; 
-    justify-items: center; 
-    align-items: center;
-    gap: 20px;
-    padding: 20px;
-}
+h1 { margin: 0; font-size: 2rem; color: #2c3e50; }
+p { margin: 5px 0; color: #7f8c8d; }
 
-/* Side images styling */
-.left-images img, .right-images img {
-    height: 200px;
-    width: auto;
-    border-radius: 8px;
-    object-fit: cover;
-}
-
-/* The Map Container */
 #map {
-    grid-column: 2 / 3;
-    height: 800px; /* Large display height */
-    width: 100%;   /* Fills the middle grid column */
-    border: 2px solid #333;
+    flex-grow: 1; /* Fills remaining screen space */
+    width: 100%;
     border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+    border: 2px solid #fff;
 }
 
-.left-images {
-    grid-column: 1 / 2;
-}
-
-.right-images {
-    grid-column: 3 / 4;
+/* Style for the Layer Control box */
+.leaflet-control-layers {
+    border-radius: 8px !important;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: bold;
 }
