@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
     <link rel="stylesheet" href="style.css">
     <title>Teton Tips</title>
 </head>
@@ -11,19 +12,10 @@
         <h1>Teton Tips</h1>
     </header>
     <section>
-        <!-- <div class = "left-images">
-            <img src="images/img1.jpg">
-            <img src="images/img2.jpg">
-            <img src="images/img3.jpg">
-        </div> -->
-        <div class = "map">
-            <img src="images/teton.jpg">
-        </div>
-        <!-- <div class = "right-images">
-            <img src="images/img4.jpg">
-            <img src="images/img6.jpg">
-            <img src="images/img5.jpg">
-        </div> -->
+        <div id="map" style="height: 800px; width: 100%;"></div>
     </section>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>

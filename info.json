@@ -1,0 +1,132 @@
+{
+  "grand_teton_national_park": {
+    "campgrounds": [
+      {
+        "category": "Campground",
+        "name": "Jenny Lake Campground",
+        "summary": "A popular tent-only site at the base of the mountains, ideal for early access to the Jenny Lake loop and ferry."
+      },
+      {
+        "category": "Campground",
+        "name": "Gros Ventre Campground",
+        "summary": "Located along the Gros Ventre River, this is the park's largest campground and a prime spot for spotting moose."
+      },
+      {
+        "category": "Campground",
+        "name": "Colter Bay Campground",
+        "summary": "A large facility near Jackson Lake with over 300 sites, offering easy access to the marina and general store."
+      },
+      {
+        "category": "Campground",
+        "name": "Signal Mountain Campground",
+        "summary": "Nestled in a timbered area near the lodge, offering a mix of standard and electric sites with views of the lake."
+      },
+      {
+        "category": "Campground",
+        "name": "Lizard Creek Campground",
+        "summary": "A quieter, more primitive option at the northern end of the park, perfect for those seeking a more remote feel."
+      },
+      {
+        "category": "Campground",
+        "name": "Headwaters Campground",
+        "summary": "Located between Grand Teton and Yellowstone, this site offers full hookups for RVs and easy access to Flagg Ranch."
+      }
+    ],
+    "hikes": [
+      {
+        "category": "Hike",
+        "name": "Cascade Canyon Trail",
+        "summary": "A spectacular trek through a glacial canyon, passing Hidden Falls and Inspiration Point with soaring peak views."
+      },
+      {
+        "category": "Hike",
+        "name": "Taggart Lake Loop",
+        "summary": "An easy 3-mile loop that offers some of the best unobstructed reflection views of the Grand Teton."
+      },
+      {
+        "category": "Hike",
+        "name": "Paintbrush Canyon to Cascade Canyon Loop",
+        "summary": "A strenuous 20-mile 'epic' for experienced hikers, crossing the high-altitude Paintbrush Divide."
+      },
+      {
+        "category": "Hike",
+        "name": "Death Canyon Trail",
+        "summary": "Features a steep climb to a stunning overlook of Phelps Lake before entering the dramatic, steep-walled canyon."
+      },
+      {
+        "category": "Hike",
+        "name": "Lakeshore Trail",
+        "summary": "An easy, family-friendly 2-mile walk around the Colter Bay peninsula with panoramic views of the northern range."
+      },
+      {
+        "category": "Hike",
+        "name": "Amphitheater Lake Trail",
+        "summary": "A challenging uphill climb through Lupine Meadows that leads to a pair of stunning alpine lakes."
+      }
+    ],
+    "lodging": [
+      {
+        "category": "Lodging",
+        "name": "Jackson Lake Lodge",
+        "summary": "A historic full-service eco-resort featuring massive 60-foot windows that frame the entire Teton Range."
+      },
+      {
+        "category": "Lodging",
+        "name": "Jenny Lake Lodge",
+        "summary": "A luxury AAA 4-Diamond retreat offering rustically elegant cabins and high-end inclusive dining."
+      },
+      {
+        "category": "Lodging",
+        "name": "Signal Mountain Lodge",
+        "summary": "The park’s only lakefront lodging on Jackson Lake, known for its family-friendly cabins and motel units."
+      },
+      {
+        "category": "Lodging",
+        "name": "Colter Bay Cabins",
+        "summary": "Authentic homestead log cabins located within a walking distance of Jackson Lake and various village amenities."
+      },
+      {
+        "category": "Lodging",
+        "name": "Grand Teton Climbers' Ranch",
+        "summary": "Affordable, community-oriented bunkhouse lodging specifically designed for mountaineers and climbers."
+      },
+      {
+        "category": "Lodging",
+        "name": "Triangle X Ranch",
+        "summary": "The only guest ranch located inside the park, providing an authentic Western 'dude ranch' experience."
+      }
+    ],
+    "food_areas": [
+      {
+        "category": "Food Area",
+        "name": "The Mural Room",
+        "summary": "An upscale dining room at Jackson Lake Lodge offering Rocky Mountain cuisine with unparalleled mountain views."
+      },
+      {
+        "category": "Food Area",
+        "name": "Trapper Grill",
+        "summary": "A casual, high-energy restaurant at Signal Mountain Lodge famous for its massive plates of nachos."
+      },
+      {
+        "category": "Food Area",
+        "name": "Dornan's Pizza & Pasta",
+        "summary": "A local favorite in Moose, WY, featuring a rooftop deck with one of the best sunset views in the park."
+      },
+      {
+        "category": "Food Area",
+        "name": "Pioneer Grill",
+        "summary": "A classic 1950s-style diner at Jackson Lake Lodge featuring a long continuous counter and quick service."
+      },
+      {
+        "category": "Food Area",
+        "name": "Leek's Pizzeria",
+        "summary": "A family-friendly pizza spot located at Leek’s Marina, perfect for a meal after a day on the lake."
+      },
+      {
+        "category": "Food Area",
+        "name": "Ranch House",
+        "summary": "Located in Colter Bay Village, this spot offers hearty breakfast buffets and rustic comfort food for dinner."
+      }
+    ]
+  }
+}
