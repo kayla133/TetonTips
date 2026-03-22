@@ -23,14 +23,14 @@ h1 { margin: 0; font-size: 2rem; color: #2c3e50; }
 p { margin: 5px 0; color: #7f8c8d; }
 
 #map {
-    flex-grow: 1; /* Fills remaining screen space */
+    flex-grow: 1;
     width: 100%;
     border-radius: 12px;
     box-shadow: 0 8px 24px rgba(0,0,0,0.12);
     border: 2px solid #fff;
 }
 
-/* Style for the Layer Control box */
+
 .leaflet-control-layers {
     border-radius: 8px !important;
     padding: 10px;

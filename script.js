@@ -1,17 +1,17 @@
-// 1. Map Initialization
+// Map Initialization
 const map = L.map('map').setView([43.79, -110.70], 10);
 
 const baseLayer = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
     attribution: '&copy; OpenStreetMap'
 }).addTo(map);
 
-// 2. Define Layer Groups
+// Define Layer Groups
 const campgroundsLayer = L.layerGroup();
 const hikesLayer = L.layerGroup();
 const lodgingLayer = L.layerGroup();
 const foodLayer = L.layerGroup();
 
-// 3. Color and Layer Mapping
+// Color and Layer Mapping
 const config = {
     "Campground": { color: "#2ed573", layer: campgroundsLayer },
     "Hike": { color: "#ffa502", layer: hikesLayer },
@@ -19,7 +19,7 @@ const config = {
     "Food Area": { color: "#ff4757", layer: foodLayer }
 };
 
-// 4. Data (All 24 locations)
+// Data
 const parkData = {
     "campgrounds": [
         { "name": "Jenny Lake Campground", "lat": 43.753, "lng": -110.723, "category": "Campground", "summary": "Tent-only site at the base of the mountains." },
@@ -55,7 +55,7 @@ const parkData = {
     ]
 };
 
-// 5. Populate Layers
+// Populate Layers
 Object.keys(parkData).forEach(key => {
     parkData[key].forEach(place => {
         const itemConfig = config[place.category];
@@ -73,13 +73,13 @@ Object.keys(parkData).forEach(key => {
     });
 });
 
-// 6. Add Layers to Map (Default all on)
+// Add Layers to Map (Default all on)
 campgroundsLayer.addTo(map);
 hikesLayer.addTo(map);
 lodgingLayer.addTo(map);
 foodLayer.addTo(map);
 
-// 7. Add Filter Control
+// Add Filter Control
 const overlayMaps = {
     "<span style='color: #2ed573'> Campgrounds</span>": campgroundsLayer,
     "<span style='color: #ffa502'> Hikes</span>": hikesLayer,
